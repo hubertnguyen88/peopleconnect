@@ -5,7 +5,7 @@ import "./customer.css";
 
 interface CustomerProps {
   id: number;
-  Avatar: (props: SvgIconProps) => JSX.Element;
+  Avatar: (props: SvgIconProps) => React.JSX.Element;
 }
 
 const Customer = (props: CustomerProps) => {
